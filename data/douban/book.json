@@ -65,7 +65,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 36869,
+				"count": 36870,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 547445,
+				"count": 547458,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -221,7 +221,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 183,
+					"rank": 176,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -247,7 +247,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 69394,
+				"count": 69396,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -334,7 +334,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 70445,
+				"count": 70447,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36386,
+				"count": 36387,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -593,7 +593,7 @@
 				"2004-7"
 			],
 			"rating": {
-				"count": 98122,
+				"count": 98123,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 472188,
+				"count": 472196,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -859,7 +859,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 221983,
+				"count": 221987,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 232564,
+				"count": 232566,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 316894,
+				"count": 316901,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -2083,7 +2083,7 @@
 				"2007-7-1"
 			],
 			"rating": {
-				"count": 5598,
+				"count": 5599,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2255,7 +2255,7 @@
 				"2009-9"
 			],
 			"rating": {
-				"count": 230372,
+				"count": 230373,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -2348,7 +2348,7 @@
 				"2001-2"
 			],
 			"rating": {
-				"count": 354425,
+				"count": 354426,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2525,7 +2525,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 832448,
+				"count": 832454,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2593,7 +2593,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 38,
+					"rank": 36,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -2619,7 +2619,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 344829,
+				"count": 344837,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2710,7 +2710,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 483051,
+				"count": 483063,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2794,7 +2794,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246554,
+				"count": 246555,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2859,7 +2859,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 70,
+					"rank": 69,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -2885,7 +2885,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 562453,
+				"count": 562454,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -3067,7 +3067,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790046,
+				"count": 790047,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3417,7 +3417,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 297973,
+				"count": 297975,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3503,7 +3503,7 @@
 				"2008-5"
 			],
 			"rating": {
-				"count": 319963,
+				"count": 319966,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -3589,7 +3589,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 519686,
+				"count": 519690,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
