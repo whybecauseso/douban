@@ -65,7 +65,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 36918,
+				"count": 36921,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 547825,
+				"count": 547855,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -247,7 +247,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 69548,
+				"count": 69568,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -334,7 +334,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 70505,
+				"count": 70514,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36435,
+				"count": 36438,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -502,7 +502,7 @@
 				"2013-10-1"
 			],
 			"rating": {
-				"count": 46967,
+				"count": 46969,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -593,7 +593,7 @@
 				"2004-7"
 			],
 			"rating": {
-				"count": 98151,
+				"count": 98156,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 472450,
+				"count": 472468,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -859,7 +859,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 222165,
+				"count": 222173,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -945,7 +945,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 10581,
+				"count": 10582,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 232683,
+				"count": 232687,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 317047,
+				"count": 317062,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1483,7 +1483,7 @@
 				"2012-5"
 			],
 			"rating": {
-				"count": 61235,
+				"count": 61237,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -1827,7 +1827,7 @@
 				"2010-6-1"
 			],
 			"rating": {
-				"count": 6523,
+				"count": 6524,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -1890,7 +1890,7 @@
 			},
 			"controversy_reason": "",
 			"cover_url": "https://dou.img.lithub.cc/book/1576580.jpg",
-			"has_ebook": true,
+			"has_ebook": false,
 			"honor_infos": [],
 			"id": "1576580",
 			"intro": "\n      ",
@@ -1922,9 +1922,7 @@
 			"type": "book",
 			"uri": "douban://douban.com/book/1576580",
 			"url": "https://book.douban.com/subject/1576580/",
-			"vendor_icons": [
-				"https://img3.doubanio.com/f/frodo/f6f620132e6d8a02d171f03114bbe2339aa8af97/pics/vendors/logo_doubanread@2x.png"
-			],
+			"vendor_icons": [],
 			"vendor_original_price": "",
 			"vendor_sale_price": ""
 		},
@@ -1980,7 +1978,7 @@
 			"intro": "失去父母的女孩简，寄居亲戚家，受尽委屈。\n长大成人后，简到一所贵族庄园担任家庭教师，庄园主人罗切斯特却暗恋上她。在偶然得知罗切斯特是有妇之夫，而且还向她隐瞒了惊人真相后，简陷入了迷茫、挣扎、苦痛。\n她该何去何从？她的自我觉醒之路，能否让她最终找到真正的爱情和幸福？本书问世百年以来，简的爱情故事和心智成熟历程，感动了全球亿万读者，更启迪了千千万万的女性。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥20.33",
+			"min_sale_price": "¥20.61",
 			"null_rating_reason": "",
 			"other_versions_count": 381,
 			"pages": [
@@ -2255,7 +2253,7 @@
 				"2009-9"
 			],
 			"rating": {
-				"count": 230397,
+				"count": 230399,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -2348,7 +2346,7 @@
 				"2001-2"
 			],
 			"rating": {
-				"count": 354458,
+				"count": 354465,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2434,7 +2432,7 @@
 				"2018-5-1"
 			],
 			"rating": {
-				"count": 15371,
+				"count": 15372,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.9
@@ -2525,7 +2523,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 832667,
+				"count": 832678,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2619,7 +2617,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 344948,
+				"count": 344958,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2710,7 +2708,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 483319,
+				"count": 483341,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2794,7 +2792,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246610,
+				"count": 246613,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2885,7 +2883,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 562657,
+				"count": 562670,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2976,7 +2974,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 511713,
+				"count": 511716,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3067,7 +3065,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790160,
+				"count": 790174,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3331,7 +3329,7 @@
 				"2003-01"
 			],
 			"rating": {
-				"count": 19404,
+				"count": 19405,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3417,7 +3415,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 298057,
+				"count": 298061,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3503,7 +3501,7 @@
 				"2008-5"
 			],
 			"rating": {
-				"count": 320068,
+				"count": 320074,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -3589,7 +3587,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 519808,
+				"count": 519812,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
