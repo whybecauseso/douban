@@ -65,7 +65,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 36923,
+				"count": 36927,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -130,7 +130,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 13,
+					"rank": 12,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 547894,
+				"count": 547950,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -221,7 +221,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 176,
+					"rank": 172,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -247,7 +247,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 69590,
+				"count": 69618,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -334,7 +334,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 70522,
+				"count": 70533,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36443,
+				"count": 36444,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -502,7 +502,7 @@
 				"2013-10-1"
 			],
 			"rating": {
-				"count": 46971,
+				"count": 46976,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -567,7 +567,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 184,
+					"rank": 183,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -593,7 +593,7 @@
 				"2004-7"
 			],
 			"rating": {
-				"count": 98162,
+				"count": 98171,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 472485,
+				"count": 472518,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -859,7 +859,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 222199,
+				"count": 222226,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -945,7 +945,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 10584,
+				"count": 10585,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 232700,
+				"count": 232716,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1297,7 +1297,7 @@
 				"2014-4"
 			],
 			"rating": {
-				"count": 2005,
+				"count": 2006,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 317083,
+				"count": 317107,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1741,7 +1741,7 @@
 				"1978-4"
 			],
 			"rating": {
-				"count": 3339,
+				"count": 3340,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -1827,7 +1827,7 @@
 				"2010-6-1"
 			],
 			"rating": {
-				"count": 6524,
+				"count": 6527,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -1997,7 +1997,7 @@
 				"2018-7"
 			],
 			"rating": {
-				"count": 1957,
+				"count": 1958,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -2169,7 +2169,7 @@
 				"2003-10-1"
 			],
 			"rating": {
-				"count": 4895,
+				"count": 4896,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2255,7 +2255,7 @@
 				"2009-9"
 			],
 			"rating": {
-				"count": 230405,
+				"count": 230408,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -2348,7 +2348,7 @@
 				"2001-2"
 			],
 			"rating": {
-				"count": 354468,
+				"count": 354482,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2434,7 +2434,7 @@
 				"2018-5-1"
 			],
 			"rating": {
-				"count": 15376,
+				"count": 15378,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.9
@@ -2525,7 +2525,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 832705,
+				"count": 832733,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2619,7 +2619,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 344967,
+				"count": 344981,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2710,7 +2710,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 483362,
+				"count": 483400,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2794,7 +2794,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246617,
+				"count": 246628,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2859,7 +2859,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 69,
+					"rank": 70,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -2885,7 +2885,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 562690,
+				"count": 562723,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2976,7 +2976,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 511717,
+				"count": 511721,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3041,9 +3041,9 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 1,
-					"title": "2024大陆首版十周年图书",
-					"uri": "douban://douban.com/subject_collection/ECLU7MQ4Y?type=rank&category=book&rank_type=year"
+					"rank": 250,
+					"title": "豆瓣图书Top250",
+					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
 			],
 			"id": "25862578",
@@ -3067,7 +3067,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790181,
+				"count": 790210,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3151,7 +3151,7 @@
 				"1998-5"
 			],
 			"rating": {
-				"count": 2254,
+				"count": 2255,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -3331,7 +3331,7 @@
 				"2003-01"
 			],
 			"rating": {
-				"count": 19410,
+				"count": 19413,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3417,7 +3417,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 298070,
+				"count": 298076,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3503,7 +3503,7 @@
 				"2008-5"
 			],
 			"rating": {
-				"count": 320081,
+				"count": 320095,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -3589,7 +3589,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 519821,
+				"count": 519835,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
