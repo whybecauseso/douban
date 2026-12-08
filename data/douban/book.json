@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 547974,
+				"count": 548019,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -247,7 +247,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 69629,
+				"count": 69649,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -334,7 +334,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 70541,
+				"count": 70544,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36445,
+				"count": 36449,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -502,7 +502,7 @@
 				"2013-10-1"
 			],
 			"rating": {
-				"count": 46976,
+				"count": 46978,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -593,7 +593,7 @@
 				"2004-7"
 			],
 			"rating": {
-				"count": 98170,
+				"count": 98176,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 472529,
+				"count": 472555,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -859,7 +859,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 222236,
+				"count": 222260,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -945,7 +945,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 10585,
+				"count": 10586,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -1031,7 +1031,7 @@
 				"2018-4-1"
 			],
 			"rating": {
-				"count": 2552,
+				"count": 2554,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 232720,
+				"count": 232737,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 317116,
+				"count": 317138,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1483,7 +1483,7 @@
 				"2012-5"
 			],
 			"rating": {
-				"count": 61237,
+				"count": 61243,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -1827,7 +1827,7 @@
 				"2010-6-1"
 			],
 			"rating": {
-				"count": 6527,
+				"count": 6528,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -1890,7 +1890,7 @@
 			},
 			"controversy_reason": "",
 			"cover_url": "https://dou.img.lithub.cc/book/1576580.jpg",
-			"has_ebook": false,
+			"has_ebook": true,
 			"honor_infos": [],
 			"id": "1576580",
 			"intro": "\n      ",
@@ -1922,7 +1922,9 @@
 			"type": "book",
 			"uri": "douban://douban.com/book/1576580",
 			"url": "https://book.douban.com/subject/1576580/",
-			"vendor_icons": [],
+			"vendor_icons": [
+				"https://img3.doubanio.com/f/frodo/f6f620132e6d8a02d171f03114bbe2339aa8af97/pics/vendors/logo_doubanread@2x.png"
+			],
 			"vendor_original_price": "",
 			"vendor_sale_price": ""
 		},
@@ -2253,7 +2255,7 @@
 				"2009-9"
 			],
 			"rating": {
-				"count": 230409,
+				"count": 230407,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -2346,7 +2348,7 @@
 				"2001-2"
 			],
 			"rating": {
-				"count": 354483,
+				"count": 354484,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2432,7 +2434,7 @@
 				"2018-5-1"
 			],
 			"rating": {
-				"count": 15378,
+				"count": 15380,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.9
@@ -2523,7 +2525,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 832739,
+				"count": 832761,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2617,7 +2619,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 344989,
+				"count": 344999,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2708,7 +2710,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 483412,
+				"count": 483454,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2792,7 +2794,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246632,
+				"count": 246637,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2883,7 +2885,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 562733,
+				"count": 562763,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2974,7 +2976,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 511721,
+				"count": 511719,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3065,7 +3067,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790219,
+				"count": 790242,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3329,7 +3331,7 @@
 				"2003-01"
 			],
 			"rating": {
-				"count": 19413,
+				"count": 19415,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3415,7 +3417,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 298081,
+				"count": 298095,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3501,7 +3503,7 @@
 				"2008-5"
 			],
 			"rating": {
-				"count": 320098,
+				"count": 320110,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -3587,7 +3589,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 519839,
+				"count": 519854,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
