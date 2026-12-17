@@ -65,7 +65,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 36961,
+				"count": 36964,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 548431,
+				"count": 548460,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -247,7 +247,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 69793,
+				"count": 69806,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -334,7 +334,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 70604,
+				"count": 70609,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36496,
+				"count": 36500,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -502,7 +502,7 @@
 				"2013-10-1"
 			],
 			"rating": {
-				"count": 46989,
+				"count": 46990,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -593,7 +593,7 @@
 				"2004-7"
 			],
 			"rating": {
-				"count": 98224,
+				"count": 98228,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 472882,
+				"count": 472910,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -859,7 +859,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 222464,
+				"count": 222483,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -945,10 +945,10 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 10595,
+				"count": 10596,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 9
+				"value": 8.9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/25886226",
 			"subtype": "book",
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 232874,
+				"count": 232887,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 317321,
+				"count": 317331,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1741,7 +1741,7 @@
 				"1978-4"
 			],
 			"rating": {
-				"count": 3340,
+				"count": 3341,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -1827,7 +1827,7 @@
 				"2010-6-1"
 			],
 			"rating": {
-				"count": 6538,
+				"count": 6539,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -1980,7 +1980,7 @@
 			"intro": "失去父母的女孩简，寄居亲戚家，受尽委屈。\n长大成人后，简到一所贵族庄园担任家庭教师，庄园主人罗切斯特却暗恋上她。在偶然得知罗切斯特是有妇之夫，而且还向她隐瞒了惊人真相后，简陷入了迷茫、挣扎、苦痛。\n她该何去何从？她的自我觉醒之路，能否让她最终找到真正的爱情和幸福？本书问世百年以来，简的爱情故事和心智成熟历程，感动了全球亿万读者，更启迪了千千万万的女性。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥16.93",
+			"min_sale_price": "¥16.97",
 			"null_rating_reason": "",
 			"other_versions_count": 381,
 			"pages": [
@@ -2083,7 +2083,7 @@
 				"2007-7-1"
 			],
 			"rating": {
-				"count": 5598,
+				"count": 5599,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2255,7 +2255,7 @@
 				"2009-9"
 			],
 			"rating": {
-				"count": 230441,
+				"count": 230443,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -2434,7 +2434,7 @@
 				"2018-5-1"
 			],
 			"rating": {
-				"count": 15412,
+				"count": 15415,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.9
@@ -2525,7 +2525,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 832985,
+				"count": 833005,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2619,7 +2619,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 345131,
+				"count": 345143,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2710,7 +2710,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 483753,
+				"count": 483771,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2794,7 +2794,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246681,
+				"count": 246684,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2885,7 +2885,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 562986,
+				"count": 563003,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2976,7 +2976,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 511729,
+				"count": 511728,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3067,7 +3067,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790398,
+				"count": 790410,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3151,7 +3151,7 @@
 				"1998-5"
 			],
 			"rating": {
-				"count": 2257,
+				"count": 2258,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -3417,7 +3417,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 298193,
+				"count": 298200,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3503,7 +3503,7 @@
 				"2008-5"
 			],
 			"rating": {
-				"count": 320223,
+				"count": 320240,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -3589,7 +3589,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 520005,
+				"count": 520017,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
