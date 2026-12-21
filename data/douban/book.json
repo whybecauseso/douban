@@ -130,7 +130,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 12,
+					"rank": 13,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 548729,
+				"count": 548733,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -221,7 +221,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 175,
+					"rank": 178,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -247,7 +247,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 69920,
+				"count": 69922,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36525,
+				"count": 36526,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -567,7 +567,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 185,
+					"rank": 186,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -593,7 +593,7 @@
 				"2004-7"
 			],
 			"rating": {
-				"count": 98249,
+				"count": 98250,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 473082,
+				"count": 473085,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 232972,
+				"count": 232973,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 317438,
+				"count": 317441,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -2434,7 +2434,7 @@
 				"2018-5-1"
 			],
 			"rating": {
-				"count": 15432,
+				"count": 15433,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.9
@@ -2525,7 +2525,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 833149,
+				"count": 833150,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2593,7 +2593,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 36,
+					"rank": 35,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -2619,7 +2619,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 345226,
+				"count": 345229,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2710,7 +2710,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 483940,
+				"count": 483944,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2794,7 +2794,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246711,
+				"count": 246713,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2859,7 +2859,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 71,
+					"rank": 70,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -2885,7 +2885,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 563137,
+				"count": 563138,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -3067,7 +3067,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790463,
+				"count": 790464,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3134,7 +3134,7 @@
 			"intro": "雷米被养父租给了一个卖艺人，从此开始了他作为流浪小艺人浪迹天涯的生活。在流浪途中，他经历了很多苦难，但他始终抱着坚定的信念，凭着顽强、坚韧的意志克服了种种磨难，终于找到了亲人、朋友，过上了幸福的生活。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥24.78",
+			"min_sale_price": "¥18.02",
 			"null_rating_reason": "",
 			"other_versions_count": 16,
 			"pages": [
@@ -3417,7 +3417,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 298260,
+				"count": 298262,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3503,7 +3503,7 @@
 				"2008-5"
 			],
 			"rating": {
-				"count": 320309,
+				"count": 320310,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -3589,7 +3589,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 520101,
+				"count": 520102,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
