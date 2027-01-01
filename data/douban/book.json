@@ -156,7 +156,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 549388,
+				"count": 549395,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -418,7 +418,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 36612,
+				"count": 36613,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -502,7 +502,7 @@
 				"2013-10-1"
 			],
 			"rating": {
-				"count": 47020,
+				"count": 47021,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -765,7 +765,7 @@
 				"1982-3"
 			],
 			"rating": {
-				"count": 473551,
+				"count": 473559,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -859,7 +859,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 222881,
+				"count": 222883,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -1211,7 +1211,7 @@
 				"2000-9"
 			],
 			"rating": {
-				"count": 233168,
+				"count": 233170,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -1390,7 +1390,7 @@
 				"2010-4"
 			],
 			"rating": {
-				"count": 317753,
+				"count": 317754,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1483,7 +1483,7 @@
 				"2012-5"
 			],
 			"rating": {
-				"count": 61348,
+				"count": 61347,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -2348,7 +2348,7 @@
 				"2001-2"
 			],
 			"rating": {
-				"count": 354583,
+				"count": 354585,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -2525,7 +2525,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 833523,
+				"count": 833527,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2619,7 +2619,7 @@
 				"2005-1"
 			],
 			"rating": {
-				"count": 345460,
+				"count": 345464,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2710,7 +2710,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 484454,
+				"count": 484460,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2794,7 +2794,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 246799,
+				"count": 246798,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -2835,7 +2835,7 @@
 				"[日] 东野圭吾"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "douban://douban.com/book/3211779/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[日] 东野圭吾 / 2008 / 南海出版公司",
 			"color_scheme": {
 				"_base_color": [
@@ -2868,7 +2868,7 @@
 			"intro": "百年一遇的数学天才石神，每天唯一的乐趣，便是去固定的便当店买午餐，只为看一眼在便当店做事的邻居靖子。\n靖子与女儿相依为命，失手杀了前来纠缠的前夫。石神提出由他料理善后。石神设了一个匪夷所思的局，令警方始终只能在外围敲敲打打，根本无法与案子沾边。石神究竟使用了什么手法？",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥20.2",
+			"min_sale_price": "",
 			"null_rating_reason": "",
 			"other_versions_count": 31,
 			"pages": [
@@ -2885,7 +2885,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 563517,
+				"count": 563521,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2976,7 +2976,7 @@
 				"2008-9"
 			],
 			"rating": {
-				"count": 511740,
+				"count": 511742,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3067,7 +3067,7 @@
 				"2014-5"
 			],
 			"rating": {
-				"count": 790657,
+				"count": 790658,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -3331,7 +3331,7 @@
 				"2003-01"
 			],
 			"rating": {
-				"count": 19499,
+				"count": 19500,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3417,7 +3417,7 @@
 				"2010-11"
 			],
 			"rating": {
-				"count": 298486,
+				"count": 298487,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -3589,7 +3589,7 @@
 				"2008-1"
 			],
 			"rating": {
-				"count": 520385,
+				"count": 520387,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
